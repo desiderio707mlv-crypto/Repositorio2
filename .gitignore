@@ -1,0 +1,4 @@
+#archivos y rutas que yo quiero ignorar para que no vayan a mi repositorio
+.env
+node_modules
+
